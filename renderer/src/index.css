@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base resets ─────────────────────────────────────────────────────────── */
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  body {
+    background-color: #0D0F14;
+    color: #E8EAED;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Disable text selection on drag (feels native) */
+    -webkit-user-select: none;
+    user-select: none;
+    line-height: 1.5;
+  }
+
+  /* Allow text selection inside content areas */
+  [data-selectable], input, textarea, [contenteditable] {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+
+  /* ── Scrollbars ──────────────────────────────────────────────────────── */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1E2330;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2A3048;
+  }
+
+  /* ── WebView fills its container ─────────────────────────────────────── */
+  webview {
+    display: flex;
+    flex: 1;
+  }
+}
+
+/* ── Utility components ──────────────────────────────────────────────────── */
+@layer components {
+  /* Electron drag regions */
+  .drag-region {
+    -webkit-app-region: drag;
+  }
+
+  .no-drag {
+    -webkit-app-region: no-drag;
+  }
+
+  /* Hide scrollbar but keep functionality */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Glass card effect */
+  .glass-card {
+    background: rgba(22, 25, 32, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+  }
+
+  /* Subtle glow for accent elements */
+  .glow-accent {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.2);
+  }
+
+  .glow-success {
+    box-shadow: 0 0 12px rgba(0, 255, 159, 0.2);
+  }
+
+  .glow-warning {
+    box-shadow: 0 0 12px rgba(255, 184, 0, 0.2);
+  }
+
+  .glow-danger {
+    box-shadow: 0 0 12px rgba(255, 59, 59, 0.2);
+  }
+}
+
+/* ── Animations ──────────────────────────────────────────────────────────── */
+@layer utilities {
+  /* Smooth tab transitions */
+  .tab-enter {
+    animation: tabSlideIn 0.2s ease-out;
+  }
+
+  @keyframes tabSlideIn {
+    from {
+      opacity: 0;
+      transform: translateX(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  /* Focus ring override for address bar */
+  .focus-glow:focus {
+    box-shadow: 0 0 0 1px rgba(0, 212, 255, 0.4),
+                0 0 12px rgba(0, 212, 255, 0.1);
+  }
+}

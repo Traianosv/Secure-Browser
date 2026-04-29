@@ -1,0 +1,82 @@
+[
+  {
+    "id": "profile-win-chrome",
+    "name": "Windows · Chrome 120",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "platform": "Win32",
+    "languages": ["en-US", "en"],
+    "hardwareConcurrency": 4,
+    "deviceMemory": 8,
+    "screen": { "width": 1920, "height": 1080, "colorDepth": 24 },
+    "webgl": {
+      "vendor": "Intel Inc.",
+      "renderer": "Intel Iris OpenGL Engine"
+    },
+    "timezone": "America/New_York",
+    "oscpu": "Windows NT 10.0; Win64; x64"
+  },
+  {
+    "id": "profile-mac-safari",
+    "name": "macOS · Safari 17",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_2) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.2 Safari/605.1.15",
+    "platform": "MacIntel",
+    "languages": ["en-US", "en"],
+    "hardwareConcurrency": 8,
+    "deviceMemory": 16,
+    "screen": { "width": 2560, "height": 1440, "colorDepth": 30 },
+    "webgl": {
+      "vendor": "Apple",
+      "renderer": "Apple M1"
+    },
+    "timezone": "America/Los_Angeles",
+    "oscpu": "Intel Mac OS X 14_2"
+  },
+  {
+    "id": "profile-linux-firefox",
+    "name": "Linux · Firefox 121",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:121.0) Gecko/20100101 Firefox/121.0",
+    "platform": "Linux x86_64",
+    "languages": ["en-US", "en", "de"],
+    "hardwareConcurrency": 4,
+    "deviceMemory": 8,
+    "screen": { "width": 1920, "height": 1080, "colorDepth": 24 },
+    "webgl": {
+      "vendor": "NVIDIA Corporation",
+      "renderer": "NVIDIA GeForce GTX 1060 6GB/PCIe/SSE2"
+    },
+    "timezone": "Europe/Berlin",
+    "oscpu": "Linux x86_64"
+  },
+  {
+    "id": "profile-win-edge",
+    "name": "Windows · Edge 120",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.2210.91",
+    "platform": "Win32",
+    "languages": ["en-GB", "en"],
+    "hardwareConcurrency": 8,
+    "deviceMemory": 16,
+    "screen": { "width": 2560, "height": 1440, "colorDepth": 24 },
+    "webgl": {
+      "vendor": "ATI Technologies Inc.",
+      "renderer": "AMD Radeon RX 580"
+    },
+    "timezone": "Europe/London",
+    "oscpu": "Windows NT 10.0; Win64; x64"
+  },
+  {
+    "id": "profile-mac-chrome",
+    "name": "macOS · Chrome 119",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36",
+    "platform": "MacIntel",
+    "languages": ["en-US"],
+    "hardwareConcurrency": 4,
+    "deviceMemory": 8,
+    "screen": { "width": 1440, "height": 900, "colorDepth": 24 },
+    "webgl": {
+      "vendor": "Intel Inc.",
+      "renderer": "Intel HD Graphics 630"
+    },
+    "timezone": "America/Chicago",
+    "oscpu": "Intel Mac OS X 10_15_7"
+  }
+]
